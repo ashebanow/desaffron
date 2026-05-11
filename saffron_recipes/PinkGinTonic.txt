@@ -1,0 +1,16 @@
+Title: Pink Gin & Tonic
+Description: 
+Source: Liquor.com
+Original URL: https://www.liquor.com/recipes/pink-plymouth-gin-tonic/
+Yield: 
+Cookbook: Andrew's Cookbook
+Section: Beverages
+Image: 
+Ingredients: 
+	1 1/2 ounces gin
+	5 dashes Angostura bitters
+	1/2 ounce lime juice, freshly squeezed
+	Fentimans tonic water
+Instructions: 
+	Add the gin, bitters and lime juice to a tall glass filled with ice.
+	Top with tonic water and stir briefly.

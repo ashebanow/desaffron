@@ -1,0 +1,19 @@
+Title: Sous Vide Soft Poached Eggs Recipe
+Description: 
+Source: Serious Eats
+Original URL: https://www.seriouseats.com/sous-vide-soft-poached-eggs
+Yield: 
+Cookbook: Andrew's Cookbook
+Section: Breakfast
+Image: 
+Ingredients: 
+	4 large eggs
+Instructions: 
+	Adjust sous-vide cooker to 143°F. Alternatively, fill a large beer cooler with hot water and use a kettle of boiling water to adjust heat to 146°F. Add eggs to sous-vide cooker or to cooler (cover if using cooler) and cook for 45 minutes. Remove from cooler and allow to cool slightly.
+	Bring a medium pot of water to a bare simmer, then lower heat until bubbles cease entirely. Working on egg at a time, carefully crack the egg near the fat end and use your fingertips to peel off an area about 1 1/2 inches square. Invert egg over a small bowl. It should slip out of the shell easily. Repeat with remaining eggs, using a separate small bowl for each.
+	srcset="https://www.seriouseats.com/thmb/i0QmGgeE-Xh56gNuu8RlHMUmceg=/700x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__20131004-sous-vide-101-egg-chorizo-corn-crouton-06-485f796caef14dbbabecd51da6946f3e.jpg 700w"
+	alt=""
+	width="610"
+	height="458"
+	class="img--noscript " />
+	Using a perforated spoon, carefully pick up eggs one at a time and dump out excess loose whites from bowls. Return eggs to bowls. Once all eggs are drained, carefully slip the eggs into the pot, swirling the water occasionally to prevent eggs from sticking to bottom. Cook until outer whites are just set, about 1 minute. Retrieve eggs with the perforated spoon and serve immediately. Alternatively, eggs can be stored in cold water in the refrigerator for up to 3 days. To reheat, place eggs in a bowl of hot water for a few minutes until warm.

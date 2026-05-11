@@ -1,0 +1,16 @@
+Title: Gin Sonic
+Description: The name suggests something big and powerful. But at its chiseled core, the Gin Sonic is a somewhat healthier version of the Gin & Tonic, comprising 1 1/2 ounces of a quality gin with 2 1/4 ounces each of soda water and tonic water. It not only reduces the amount of sugar and some of quinine’s inherent bitterness but also allows for the botanical flavors to shine through.
+Source: Liquor.com
+Original URL: https://www.liquor.com/recipes/gin-sonic/
+Yield: 
+Cookbook: Andrew's Cookbook
+Section: Beverages
+Image: 
+Ingredients: 
+	1 1/2 ounces Roku gin
+	2 1/4 ounces club soda
+	2 1/4 ounces tonic water
+	Garnish: yuzu twist
+Instructions: 
+	Combine all ingredients in a highball glass over ice.
+	Garnish with a yuzu twist.
